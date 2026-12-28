@@ -1,1 +1,9 @@
-Exp1_SHA256/node_modules/
+# Ignore node_modules in all experiments
+**/node_modules/
+
+# Ignore environment variables
+**/.env
+
+# Ignore build folders
+**/dist/
+**/build/
