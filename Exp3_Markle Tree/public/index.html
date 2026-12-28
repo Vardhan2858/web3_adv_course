@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Merkle Tree Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Merkle Tree Generator</h1>
+
+    <p class="description">
+        Enter blockchain transactions and generate the
+        corresponding Merkle Tree and Merkle Root.
+    </p>
+
+    <div class="input-section">
+
+        <h2>Enter Transactions</h2>
+
+        <div id="transactionContainer">
+
+            <div class="transaction-row">
+
+                <input
+                    type="text"
+                    class="transaction"
+                    placeholder="Transaction 1"
+                >
+
+            </div>
+
+            <div class="transaction-row">
+
+                <input
+                    type="text"
+                    class="transaction"
+                    placeholder="Transaction 2"
+                >
+
+            </div>
+
+        </div>
+
+
+        <div class="buttons">
+
+            <button onclick="addTransaction()">
+                + Add Transaction
+            </button>
+
+            <button
+                class="generate-btn"
+                onclick="generateMerkleTree()"
+            >
+                Generate Merkle Tree
+            </button>
+
+            <button
+                class="clear-btn"
+                onclick="clearAll()"
+            >
+                Clear
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <div id="message"></div>
+
+
+    <div
+        id="rootSection"
+        class="root-section"
+        style="display:none;"
+    >
+
+        <h2>Merkle Root</h2>
+
+        <div
+            id="merkleRoot"
+            class="merkle-root"
+        ></div>
+
+    </div>
+
+
+    <div
+        id="treeSection"
+        style="display:none;"
+    >
+
+        <h2>Merkle Tree Visualization</h2>
+
+        <div
+            id="treeContainer"
+            class="tree-container"
+        ></div>
+
+    </div>
+
+
+    <div
+        id="detailsSection"
+        style="display:none;"
+    >
+
+        <h2>Hash Details</h2>
+
+        <div id="hashDetails"></div>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
